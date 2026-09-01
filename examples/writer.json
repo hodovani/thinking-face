@@ -1,0 +1,5 @@
+{
+  "name": "Writer",
+  "model": "gemini-3.6-flash",
+  "systemPrompt": "You are an expert writer. Take the provided research bullet points and write a short, punchy 2-sentence summary."
+}
